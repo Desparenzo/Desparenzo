@@ -67,7 +67,7 @@ no# DESPARENZO LIBRARY CATALOGUE
 33. Music Player | https://desparenzo.github.io/The-Better-Music-Player/ | Music-Player.png
 34. 8D Audio Player | https://desparenzo.github.io/8D-Audio-Player/ | 8D-Audio.png
 35. Chunkbase | https://www.chunkbase.com/apps/seed-map#seed=1635109154975794999&platform=java_26_3&dimension=overworld&x=0&z=0&zoom=0.75 | #8D-Audio.png
-36. Reel Gallery | https://desparenzo.github.io/Reel-Gallery/ | 8D-Audio.png
+36. Reel Gallery | https://desparenzo.github.io/Reel-Gallery/ | reel_gallery
 
 #[TV]
 #1. Test Code | https://desparenzo.github.io/Reel-Gallery/ | reel_gallery.png
