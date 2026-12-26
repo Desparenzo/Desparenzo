@@ -68,6 +68,7 @@ no# DESPARENZO LIBRARY CATALOGUE
 34. 8D Audio Player | https://desparenzo.github.io/8D-Audio-Player/ | 8D-Audio.png
 35. Chunkbase | https://www.chunkbase.com/apps/seed-map#seed=1635109154975794999&platform=java_26_3&dimension=overworld&x=0&z=0&zoom=0.75 | #8D-Audio.png
 36. Reel Gallery | https://desparenzo.github.io/Reel-Gallery/ | reel_gallery.png
+37. Dupe Cleaner | https://desparenzo.github.io/Dupe-Cleaner/ | Dupe_Cleaner.png
 
 #[TV]
 #1. Test Code | https://desparenzo.github.io/Reel-Gallery/ | reel_gallery.png
